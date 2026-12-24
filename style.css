@@ -319,4 +319,96 @@ ul {
 }
 
 /* ------about ends----- */
+/* ------Product start----- */
+.Product_header {
+    text-align: center;
+}
+.product_content {
+    display: grid;
+    grid-template-columns:repeat(3, 1fr) ;
+    gap: 2rem;
+
+}
+.product_card {
+    padding: 20px;
+    border: 1px solid #e6e6e6 ;
+    border-radius: 10px ;
+    cursor: pointer;
+    box-shadow: rgba(100, 100, 111, 0.2) 0px 7px 29px 0px;
+    transition: 0.4s;
+     &:hover{
+        box-shadow: rgba(100, 100, 111, 0.5) 0px 7px 29px 0px;
+    }
+}
+.procuct_img {
+    width: 100%;
+    height: 200px;
+    border-radius: 10px ;
+    overflow: hidden;
+    position: relative;
+}
+.product_img_link {
+    width: 100%;
+    height: 100%;
+}
+.procuct_img a img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center;
+    border-radius: 10px ;
+    transition: 1s;
+     &:hover{
+        scale: 1.2;
+    }
+}
+.Product_icon {
+    position: absolute;
+    top: 50%;
+    right: 0;
+    transform: translate(100%, -30%);
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    transition: 0.5s;
+}
+.Product_icon i {
+    color: #e6e6e6;
+    font-size: 16px;
+ 
+}
+.product_i {
+    width: 40px;
+    height: 40px;
+    border:1px solid #e6e6e6;
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    border-radius: 50%;
+}
+.product_card:hover .Product_icon {
+   transform: translate(0, -23%);
+
+}
+.product_text {
+    padding: 1em 0;
+}
+.product_text h2{
+    color: #7A6D2A;
+    font-size: 20px;
+    font-weight: 500px;
+    text-transform: capitalize;
+}
+.product_text p{
+    color: #676767;
+    font-size: 14px;
+    font-weight: 500px;
+    text-transform: capitalize;
+    padding-top: 10px;
+    text-align: justify;
+}
+
+
+/* ------Product ends----- */
 

@@ -1,0 +1,20 @@
+@media (width >= 400) {
+    
+}
+@media (width <= 600) {
+    
+}
+@media (400px <= width <= 600) {
+    
+}
+@media (width = 500px) {
+
+}
+
+:root {
+    color-scheme: light dark;
+}
+body {
+    background-color: light-dark(white, black) ;
+    color : light-dark(black,white);
+}
