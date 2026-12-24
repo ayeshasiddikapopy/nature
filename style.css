@@ -197,7 +197,7 @@ h2::before{
     font-weight: 700 ;
     font-family: "Vujahday Script", cursive;
     text-transform: capitalize ;
-    transition: 0.4s;
+    transition: all 0.4s ease;
 }
 .logo li:hover,.logo a{ 
     color: #2C351A;
@@ -229,7 +229,7 @@ ul {
     bottom: 0 ;
     left: 0;
     background:#2C351A;
-    transition: 0.4s ;
+    transition: all 0.4s ease;
 }
 .menu ul li:hover::before {
     width: 100%;
@@ -309,7 +309,7 @@ ul {
     background: #7A6D2A;
     border-radius: 10px;
     border: 0;
-    transition: 0.5s;
+    transition: 0.5sall 0.4s ease;
 }
 .about_btn button:hover {
     background: #2C351A;
@@ -331,7 +331,7 @@ ul {
     border-radius: 10px ;
     cursor: pointer;
     box-shadow: rgba(100, 100, 111, 0.2) 0px 7px 29px 0px;
-    transition: 0.4s;
+    transition: all 0.4s ease;
      &:hover{
         box-shadow: rgba(100, 100, 111, 0.5) 0px 7px 29px 0px;
     }
@@ -353,7 +353,7 @@ ul {
     object-fit: cover;
     object-position: center;
     border-radius: 10px ;
-    transition: 1s;
+    transition: all 0.4s ease;
      &:hover{
         scale: 1.2;
     }
@@ -367,7 +367,7 @@ ul {
     display: flex;
     flex-direction: column;
     gap: 20px;
-    transition: 0.5s;
+    transition: all 0.4s ease;
 }
 .Product_icon i {
     color: #e6e6e6;
@@ -411,7 +411,6 @@ ul {
     height: 500px;
     overflow: hidden;
     position: relative;
-
 }
 
 .vedio video {
@@ -422,4 +421,119 @@ ul {
     object-position: center;
 }
 /* --------vedieo end--------- */
+/* --------contact start------- */
+.contact{
+}
+.contact_header{
+    text-align: center;
+}
+.form {
+    width: 100%;
+    max-width: 600px;
+    margin: auto;
+    padding: 30px;
+    box-sizing: border-box;
+    text-align: center;
+}
+
+.input_box {
+    position: relative;
+    width: 100%;
+    margin-bottom: 25px;
+}
+
+.input_box input,
+.input_box textarea {
+    width: 100%;
+    padding: 15px;
+    border: 0.5px solid #ccc;
+    border-radius: 4px;
+    outline: none;
+    background: transparent;
+    font-size: 16px;
+    color: #222;
+    box-sizing: border-box;
+    transition: all 0.3s ease;
+}
+
+.input_box textarea {
+    resize: vertical;
+    min-height: 130px;
+}
+
+.input_box label {
+    position: absolute;
+    left: 15px;
+    top: 15px;
+    font-size: 15px;
+    color: #888;
+    pointer-events: none;
+    transition: all 0.3s ease;
+    background: white;
+    padding: 0 5px;
+}
+
+/* Input focus animation */
+.input_box input:focus,
+.input_box textarea:focus {
+    border-color: #7A6D2A;
+    box-shadow: 0 0 8px rgba(230, 126, 34, 0.15);
+}
+
+/* Floating label animation */
+.input_box input:focus ~ label,
+.input_box input:valid ~ label,
+.input_box textarea:focus ~ label,
+.input_box textarea:valid ~ label {
+    top: -9px;
+    left: 12px;
+    font-size: 12px;
+    color: #7A6D2A;
+}
+
+.submit_btn {
+    padding: 14px 30px;
+    background: #2C351A;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-size: 16px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+
+}
+
+.submit_btn:hover {
+    background: #7A6D2A;
+    transform: translateY(-3px);
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.15);
+}
+
+/* Mobile responsive */
+@media (max-width: 576px) {
+    .form {
+        padding: 20px 15px;
+    }
+    .submit_btn {
+        width: 100%;
+    }
+}
+
+
+.map {
+    width: 100%;
+    height: 400px;
+    border-radius: 12px;
+}
+
+.map iframe {
+    width: 100%;
+    height: 100%;
+    border: 0;
+}
+
+
+/* --------contact end--------- */
+
+
 
