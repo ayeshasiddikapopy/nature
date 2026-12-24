@@ -277,9 +277,6 @@ ul {
 }
 /* ------hero ends----- */
 /* ------about start----- */
-.about {
-
-}
 .about .about_header {
     text-align: center;
 }
@@ -317,7 +314,6 @@ ul {
 .about_btn button:hover {
     background: #2C351A;
 }
-
 /* ------about ends----- */
 /* ------Product start----- */
 .Product_header {
@@ -376,7 +372,6 @@ ul {
 .Product_icon i {
     color: #e6e6e6;
     font-size: 16px;
- 
 }
 .product_i {
     width: 40px;
@@ -389,7 +384,6 @@ ul {
 }
 .product_card:hover .Product_icon {
    transform: translate(0, -23%);
-
 }
 .product_text {
     padding: 1em 0;
@@ -410,5 +404,22 @@ ul {
 }
 
 
-/* ------Product ends----- */
+/* ------Product ends--------- */
+/* --------vedieo start------- */
+.vedio {
+    width: 100%;
+    height: 500px;
+    overflow: hidden;
+    position: relative;
+
+}
+
+.vedio video {
+    width: 100%;
+    height: 100%;
+    display: block;
+    object-fit: cover;
+    object-position: center;
+}
+/* --------vedieo end--------- */
 
