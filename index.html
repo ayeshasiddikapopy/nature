@@ -11,8 +11,13 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&family=Roboto:ital,wght@0,100..900;1,100..900&family=Vujahday+Script&display=swap" rel="stylesheet">
+    <link
+    rel="stylesheet"
+    href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css"
+    />
     <link rel="stylesheet" href="style.css">
     <link rel="stylesheet" href="responsive.css">
+    <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
 </head>
 
 <body>
@@ -96,21 +101,24 @@
      </section>
     <!-- ============about end============= -->
     <!-- ============product start=========== -->
-     <!-- <section>
+     <section>
         <div class="Product top_space bottom_space">
-                <div class="container">
-                    <div class="Product_header header_cmn bottom_space">
-                    <h2>Product</h2>
+            <div class="container">
+                <div class="Product_header header_cmn bottom_space">
+                <h2>Product</h2>
                 </div>
-                <div class="product_content">
-                    <div class="product_card">
-                        
-                        <div class="procuct_img">
-                            <a href="/product.html" class="product_img_link">
-                                <picture>
-                                    <img src="./images/product1.jpg" alt="image">
-                                </picture>
-                            </a>
+            
+                <div class="product_content swiper">
+                    <div class="swiper-wrapper">
+                        <!-- Product 1 -->
+                        <div class="product_card swiper-slide">
+                            <div class="procuct_img">
+                                <a href="/product.html" class="product_img_link">
+                                    <picture>
+                                        <img src="./images/product1.jpg" alt="Tree doll">
+                                    </picture>
+                                </a>
+
                                 <div class="Product_icon">
                                     <div class="product_i">
                                         <i class="fa-regular fa-heart"></i>
@@ -118,23 +126,22 @@
                                     <div class="product_i">
                                         <i class="fa-solid fa-cart-shopping"></i>
                                     </div>
-                                    
-                                    
                                 </div>
                             </div>
-                        <div class="product_text">
-                            <a href="/product.html"> <h2>tree doll</h2></a>
-                            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Blanditiis, numquam.</p>
+
+                            <div class="product_text">
+                                <a href="/product.html"><h2>Tree Doll</h2></a>
+                                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Blanditiis, numquam.</p>
+                            </div>
                         </div>
-                    </div>
-                    <div class="product_card">
-                        
-                        <div class="procuct_img">
-                            <a href="/product.html" class="product_img_link">
-                                <picture>
-                                    <img src="./images/product2.jpg" alt="image">
-                                </picture>
-                            </a>
+                        <!-- Product 2 -->
+                        <div class="product_card swiper-slide">
+                            <div class="procuct_img">
+                                <a href="/product.html" class="product_img_link">
+                                    <picture>
+                                        <img src="./images/product2.jpg" alt="Mountain">
+                                    </picture>
+                                </a>
                                 <div class="Product_icon">
                                     <div class="product_i">
                                         <i class="fa-regular fa-heart"></i>
@@ -142,23 +149,22 @@
                                     <div class="product_i">
                                         <i class="fa-solid fa-cart-shopping"></i>
                                     </div>
-                                    
-                                    
                                 </div>
                             </div>
-                        <div class="product_text">
-                            <a href="/product.html"> <h2>mountain</h2></a>
-                            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Blanditiis, numquam.</p>
+                            <div class="product_text">
+                                <a href="/product.html"><h2>Mountain</h2></a>
+                                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Blanditiis, numquam.</p>
+                            </div>
                         </div>
-                    </div>
-                    <div class="product_card">
-                        
-                        <div class="procuct_img">
-                            <a href="/product.html" class="product_img_link">
-                                <picture>
-                                    <img src="./images/product3.jpg" alt="image">
-                                </picture>
-                            </a>
+                        <!-- Product 3 -->
+                        <div class="product_card swiper-slide">
+                            <div class="procuct_img">
+                                <a href="/product.html" class="product_img_link">
+                                    <picture>
+                                        <img src="./images/product3.jpg" alt="Christmas">
+                                    </picture>
+                                </a>
+
                                 <div class="Product_icon">
                                     <div class="product_i">
                                         <i class="fa-regular fa-heart"></i>
@@ -166,20 +172,90 @@
                                     <div class="product_i">
                                         <i class="fa-solid fa-cart-shopping"></i>
                                     </div>
-                                    
-                                    
                                 </div>
                             </div>
-                        <div class="product_text">
-                            <a href="/product.html"> <h2>chrismas</h2></a>
-                            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Blanditiis, numquam.</p>
+
+                            <div class="product_text">
+                                <a href="/product.html"><h2>Christmas</h2></a>
+                                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Blanditiis, numquam.</p>
+                            </div>
+                        </div>
+                        <!-- Product 4 -->
+                        <div class="product_card swiper-slide">
+                            <div class="procuct_img">
+                                <a href="/product.html" class="product_img_link">
+                                    <picture>
+                                        <img src="./images/product1.jpg" alt="Forest">
+                                    </picture>
+                                </a>
+                                <div class="Product_icon">
+                                    <div class="product_i">
+                                        <i class="fa-regular fa-heart"></i>
+                                    </div>
+                                    <div class="product_i">
+                                        <i class="fa-solid fa-cart-shopping"></i>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="product_text">
+                                <a href="/product.html"><h2>Forest</h2></a>
+                                <p>Discover the beauty of nature with peaceful forest views.</p>
+                            </div>
+                        </div>
+                        <!-- Product 5 -->
+                        <div class="product_card swiper-slide">
+                            <div class="procuct_img">
+                                <a href="/product.html" class="product_img_link">
+                                    <picture>
+                                        <img src="./images/product2.jpg" alt="Green Garden">
+                                    </picture>
+                                </a>
+                                <div class="Product_icon">
+                                    <div class="product_i">
+                                        <i class="fa-regular fa-heart"></i>
+                                    </div>
+                                    <div class="product_i">
+                                        <i class="fa-solid fa-cart-shopping"></i>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="product_text">
+                                <a href="/product.html"><h2>Green Garden</h2></a>
+                                <p>Bring natural beauty and freshness into your life.</p>
+                            </div>
+                        </div>
+                        <!-- Product 6 -->
+                        <div class="product_card swiper-slide">
+                            <div class="procuct_img">
+                                <a href="/product.html" class="product_img_link">
+                                    <picture>
+                                        <img src="./images/product1.jpg" alt="Sunset">
+                                    </picture>
+                                </a>
+                                <div class="Product_icon">
+                                    <div class="product_i">
+                                        <i class="fa-regular fa-heart"></i>
+                                    </div>
+                                    <div class="product_i">
+                                        <i class="fa-solid fa-cart-shopping"></i>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="product_text">
+                                <a href="/product.html"><h2>Sunset</h2></a>
+                                <p>Enjoy the magical beauty of a peaceful sunset.</p>
+                            </div>
                         </div>
                     </div>
+                    <!-- Slider arrows -->
+                    <div class="swiper-button-prev"></div>
+                    <div class="swiper-button-next"></div>
+                    <!-- Pagination -->
+                    <div class="swiper-pagination"></div>
                 </div>
-                
             </div>
         </div>
-     </section> -->
+     </section>
     <!-- ============product end============= -->
     <!-- ============vedieo start=========== -->
      <!-- <section>
@@ -305,6 +381,47 @@
         menuToggle.addEventListener("click", function () {
             menu.classList.toggle("active");
         });
+
+        // slider
+
+const productSlider = new Swiper(".product_content", {
+    // slidesPerView: 2.5,
+    slidesPerView: 3,
+    spaceBetween: 20,
+    loop: false,
+    speed: 800,
+    autoplay: {
+        delay: 2500,
+        disableOnInteraction: false,
+    },
+
+    navigation: {
+        nextEl: ".swiper-button-next",
+        prevEl: ".swiper-button-prev",
+    },
+
+    // pagination: {
+    //     el: ".swiper-pagination",
+    //     clickable: true,
+    // },
+
+    breakpoints: {
+        320: {
+            slidesPerView: 1,
+            spaceBetween: 15,
+        },
+
+        576: {
+            slidesPerView: 2,
+            spaceBetween: 20,
+        },
+
+        1040: {
+            slidesPerView: 2.5,
+            spaceBetween: 25,
+        },
+    },
+});
 
     </script>
 </html>

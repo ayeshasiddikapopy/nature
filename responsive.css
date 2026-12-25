@@ -74,6 +74,14 @@ body {
     .about_text {
         padding-top: 20px;
     }
+    /*----------- product------ */
+     .procuct_img img {
+        height: 250px;
+    }
+
+    .product_text {
+        padding: 15px;
+    }
 }
 @media (max-width: 768px) {
     .hero
