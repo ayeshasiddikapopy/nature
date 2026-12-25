@@ -82,6 +82,10 @@ body {
     .product_text {
         padding: 15px;
     }
+    /* vedio */
+    .vedio {
+    height: 300px;
+    }
 }
 @media (max-width: 768px) {
     .hero
