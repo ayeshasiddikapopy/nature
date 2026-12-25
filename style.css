@@ -605,7 +605,7 @@ h2::before{
 }
 
 .footer {
-    width: 100%;
+    /* width: 100%; */
     background: #2C351A;
     color: #fff;
     padding: 60px 0 20px;
@@ -615,6 +615,7 @@ h2::before{
     display: grid;
     grid-template-columns: 1.5fr 1fr 1fr 1.2fr;
     gap: 35px;
+    text-align: center;
 }
 
 .footer_address h2 {
@@ -690,7 +691,7 @@ h2::before{
 .footer_bottom {
     border-top: 1px solid rgba(255,255,255,0.2);
     margin-top: 45px;
-    padding-top: 20px;
+    padding: 20px 0;
     text-align: center;
 }
 
@@ -699,23 +700,6 @@ h2::before{
     color: #ccc;
 }
 
-/* Responsive */
-@media (max-width: 992px) {
-    .footer_content {
-        grid-template-columns: repeat(2, 1fr);
-    }
-}
-
-@media (max-width: 576px) {
-    .footer {
-        padding: 40px 0 20px;
-    }
-
-    .footer_content {
-        grid-template-columns: 1fr;
-        gap: 30px;
-    }
-}
 
 /* --------footer end--------- */
 

@@ -81,6 +81,9 @@ body {
     .vedio {
     height: 300px;
     }
+      .footer_content {
+        grid-template-columns: repeat(1, 1fr) !important;
+    }
 }
 @media (max-width: 768px) {
     .hero
@@ -106,6 +109,9 @@ body {
     }
     .about_text {
         padding-top: 20px;
+    }
+     .footer_content {
+        grid-template-columns: repeat(2, 1fr);
     }
 }
 @media (max-width: 1040px) {
